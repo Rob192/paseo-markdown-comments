@@ -1,0 +1,9 @@
+{
+  "id": "paseo-markdown-comments",
+  "name": "Markdown comments",
+  "description": "Select rendered Markdown and keep review comments inside the file for your agent.",
+  "media": ["assets/desktop.png", "assets/desktop-dark.png", "assets/compact.png"],
+  "requirements": {
+    "paseo": ">=0.16.2"
+  }
+}
